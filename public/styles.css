@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px auto; }
+h1 { margin-bottom: 10px; }
+.inline { display: inline-block; margin-left: 20px; }
+.btn { padding: 6px 10px; border: 1px solid #ccc; text-decoration: none; }
+ul li { margin: 6px 0; }
+label { display: inline-block; margin: 6px 0; }
+input, button { padding: 6px; }
